@@ -31,10 +31,6 @@ npm run dev
 
 Abra o endereço local indicado pelo Vite.
 
-## Publicação
-
-O workflow em `.github/workflows/deploy.yml` compila e publica o site no GitHub Pages a cada envio para `main`. No repositório, habilite **Settings → Pages → Build and deployment → GitHub Actions**.
-
 ## Armazenamento e limites atuais
 
 Os dados ficam no `localStorage` do navegador. Eles não são enviados a um servidor, não sincronizam entre dispositivos e podem ser apagados ao limpar os dados do navegador. O botão do WhatsApp abre uma mensagem preenchida; o usuário ainda precisa revisar e enviar a mensagem no WhatsApp. Não use dados reais de clientes nesta versão de demonstração.
