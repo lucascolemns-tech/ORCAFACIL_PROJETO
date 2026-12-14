@@ -4,7 +4,7 @@ Aplicação web para prestadores de serviço criarem, enviarem e acompanharem or
 
 ## Demonstração
 
-Após a publicação pelo GitHub Pages, a demonstração ficará disponível em `https://SEU-USUARIO.github.io/orcafacil/`.
+Após a publicação pelo GitHub Pages, a demonstração ficará disponível em <https://lucascolemns-tech.github.io/ORCAFACIL_PROJETO/>.
 
 ## Funcionalidades
 
