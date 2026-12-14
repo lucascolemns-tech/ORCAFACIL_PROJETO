@@ -60,7 +60,7 @@ function App() {
 
   return <main className="app-shell">
     <header className="topbar"><a className="brand" href="#inicio"><span className="brand-mark"><BriefcaseBusiness size={17} /></span><span>orçafácil</span></a><div className="top-actions"><span className="top-note">Propostas claras. Mais serviços fechados.</span><button className="settings-button" onClick={() => setSettingsOpen(true)}><Settings2 size={16} /> Meu negócio</button></div></header>
-    <section className="intro" id="inicio"><div><span className="eyebrow"><Sparkles size={13} /> SEU ESTÚDIO DE ORÇAMENTOS</span><h1>Seu próximo trabalho<br /><em>começa por aqui.</em></h1><p>Crie propostas claras, envie ao cliente e acompanhe cada oportunidade.</p><button className="example-link" onClick={loadExample}>Ver exemplo preenchido <ArrowUpRight size={14} /></button></div><div className="intro-stamp"><span>✳</span><small>feito para<br />bons negócios</small></div></section>
+    <section className="intro" id="inicio"><div><span className="eyebrow"><Sparkles size={13} /> SEU ESTÚDIO DE ORÇAMENTOS</span><h1>Seu próximo trabalho<br /><em>começa por aqui.</em></h1><p>Crie propostas claras, envie ao cliente e acompanhe cada oportunidade.</p><button className="example-link" onClick={loadExample}>Ver exemplo preenchido <ArrowUpRight size={14} /></button></div></section>
     {notice && <div className="notice" role="status"><Check size={15} /><span>{notice}</span><button onClick={() => setNotice('')} aria-label="Fechar aviso"><X size={15} /></button></div>}
     <div className="workspace">
       <section className="form-card">
